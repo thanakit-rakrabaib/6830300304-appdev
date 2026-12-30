@@ -1,0 +1,75 @@
+/* Basic page styles */
+:root {
+    font-family: Arial, "Noto Sans Thai", sans-serif;
+    color: #1f2937;
+    background: #f3f4f6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: min(92%, 960px);
+    margin: 0 auto;
+}
+
+.site-header {
+    padding: 2.5rem 0;
+    color: #ffffff;
+    background: #1d4ed8;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0 0 0.5rem;
+}
+
+.site-header p {
+    margin: 0;
+}
+
+main {
+    flex: 1;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.welcome-card {
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+button {
+    padding: 0.75rem 1.25rem;
+    color: #ffffff;
+    background: #2563eb;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+.message {
+    min-height: 1.5rem;
+    font-weight: 600;
+}
+
+.site-footer {
+    padding: 1rem 0;
+    color: #e5e7eb;
+    background: #111827;
+    text-align: center;
+}

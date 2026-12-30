@@ -1,0 +1,10 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio Code workspace settings
+.vscode/
+
+# Logs
+*.log
